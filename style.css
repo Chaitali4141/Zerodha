@@ -1,0 +1,191 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial;
+}
+/* Header start */
+.header{
+    display:flex;
+    justify-content: space-between;
+    padding:0 140px;
+    height:56px;
+    align-items: center;
+     border-bottom: 1px solid #f3f3f3;
+}
+
+.header img{
+    width:132px;
+}
+
+.header-right{
+display: flex;
+gap:32px;
+}
+
+.header-right a{
+    text-decoration: none;
+    color:#666;
+    font-family: Arial;
+
+}
+/* Header end */
+
+
+
+
+/* Hero section start */
+.hero{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    color: #424242;
+
+}
+
+.hero img{
+    width:600px;
+    margin:52px 0;
+}
+
+.hero h1{
+margin-bottom: 15px;
+}
+.hero p{
+    margin-bottom: 20px;
+}
+.hero a{
+    text-decoration: none;
+    display:flex;
+    color:white;
+    background-color: #387ed1;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+/* Hero section end */
+
+
+/* Trust section start */
+
+.trust-section{
+    display:flex;
+    justify-content: space-between;
+    padding:0 140px;
+    margin-top:100px;
+}
+.trust-section a{
+    text-decoration: none;
+    color:#387ed1;
+}
+
+.trust-left h2{
+    padding-bottom:40px;
+}
+.trust-left h3{
+    margin-bottom:40px;
+}
+.trust-left p{
+    margin-bottom:36px;
+}
+.trust-section img{
+    width:540px;
+}
+.trust-right{
+    text-align: center;
+}
+.Product-link{
+    margin-right :50px;
+}
+
+/* Trust section end */
+
+/* News channel logo section start */
+.news-section {
+margin-top:60px ;
+text-align: center;
+}
+/* News channel logo section end */
+
+
+/* pricing-section start */
+
+.pricing-section{
+    display: flex;
+    padding: 50px 140px;
+    gap: 40px;
+    margin-top:80px;
+}
+.pricing-section-left p{
+    margin:40px 0;
+    width:400px;
+}
+.pricing-section-left a{
+    text-decoration: none;
+    color:#387ed1;
+}
+.pricing-section-right{
+    display:flex;
+    font-size: 8px;
+}
+.pricing-section-right div{
+    display:flex;
+}
+.pricing-section-right img{
+    width:108px;
+}
+.pricing-section-right  p{
+    margin-top:80px; 
+    opacity:0.7;   
+}
+/* pricing-section end */
+
+
+
+/* Varsity section start */
+.varsity-section{
+    display:flex;
+    padding:50px 140px;
+    gap:60px;
+    margin-top:50px;
+}
+.varsity-section-right p{
+    margin:30px 0;
+    
+}
+.varsity-section-right a{
+    text-decoration: none;
+    color:#387ed1;  
+}
+/* varsity section end */
+
+
+
+/* Footer-section start */
+
+.footer-section{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    color: #424242;
+    margin:40px 0;
+}
+.footer-section h3{
+    margin-bottom: 30px;
+}
+.footer-section p{
+    margin-bottom:30px;
+    opacity:0.9;
+}
+.footer-section a{
+
+    text-decoration: none;
+    display:flex;
+    color:white;
+    background-color: #387ed1;
+    padding:6px 12px;
+    border-radius: 4px;
+}
+/* Footer-section end */
